@@ -1,0 +1,20 @@
+# Local tooling and credentials
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+
+# OS files and temporary outputs
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Keep experiments and large artifacts in their own repositories
+checkpoints/
+model_weights/
+raw_data/

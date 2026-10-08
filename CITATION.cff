@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "To cite an individual paper, use the citation in its publication folder. This metadata describes the publication collection."
+type: dataset
+title: "Research Publications of Palak Deb Patra"
+authors:
+  - family-names: "Patra"
+    given-names: "Palak Deb"
+    email: "palakdevpatra@gmail.com"
+    alias: "CaptainBlue793"
+url: "https://github.com/CaptainBlue793/research-publications"
+repository-code: "https://github.com/CaptainBlue793/research-publications"
+abstract: "A maintained catalogue of research publications by Palak Deb Patra, with publication details, citations, verification sources, and related resources."
+keywords:
+  - research publications
+  - computer vision
+  - low-light image enhancement
+  - deep learning

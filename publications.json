@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "owner": {
+    "name": "Palak Deb Patra",
+    "github": "CaptainBlue793",
+    "email": "palakdevpatra@gmail.com"
+  },
+  "publications": [
+    {
+      "id": "2026-bidirectional-convgru-gan",
+      "title": "Bidirectional Convolutional-GRU Integrated GAN for Unpaired Low-Light Image Enhancement",
+      "authors": [
+        "Palak Deb Patra",
+        "Santosh Kumar Panda",
+        "Manoj Kumar Bishwal",
+        "Pankaj Kumar Sa"
+      ],
+      "year": 2026,
+      "type": "conference-paper",
+      "venue": "2026 International Conference on Signal Processing and Communications (SPCOM)",
+      "publisher": "IEEE",
+      "status": "published",
+      "publication_month": "2026-07",
+      "pages": "1-5",
+      "conference_dates": {
+        "start": "2026-07-16",
+        "end": "2026-07-18"
+      },
+      "location": "Indian Institute of Science, Bengaluru, India",
+      "doi": "10.1109/SPCOM71105.2026.11622932",
+      "topics": ["computer vision", "low-light image enhancement", "deep learning", "GAN", "bidirectional Conv-GRU", "unpaired learning"],
+      "path": "publications/2026/bidirectional-convgru-gan/README.md",
+      "links": {
+        "doi": "https://doi.org/10.1109/SPCOM71105.2026.11622932",
+        "publisher": "https://ieeexplore.ieee.org/document/11622932/",
+        "crossref": "https://api.crossref.org/works/10.1109/SPCOM71105.2026.11622932",
+        "conference_record": "https://ece.iisc.ac.in/~spcom/2026/accepted_papers_complete.html",
+        "bibliographic_record": "https://eurekamag.com/research/109/996/109996877.php",
+        "manuscript": null,
+        "code": null,
+        "dataset": null,
+        "slides": null,
+        "poster": null
+      },
+      "verification": {
+        "checked_on": "2026-10-08",
+        "conference_acceptance": "verified-primary-source",
+        "author_order": "verified-primary-source",
+        "doi": "verified-ieee-crossref-deposit",
+        "publisher_metadata": "verified-ieee-crossref-deposit",
+        "publisher_page_access": "unavailable-during-check"
+      }
+    }
+  ]
+}

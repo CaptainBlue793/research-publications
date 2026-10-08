@@ -1,0 +1,12 @@
+P. D. Patra, S. K. Panda, M. K. Bishwal, and P. K. Sa,
+"Bidirectional Convolutional-GRU Integrated GAN for Unpaired Low-Light Image Enhancement,"
+in 2026 International Conference on Signal Processing and Communications (SPCOM),
+IEEE, 2026, pp. 1-5. doi: 10.1109/SPCOM71105.2026.11622932
+
+Conference dates: July 16-18, 2026, IISc Bengaluru, India.
+Author order and acceptance verified against the official conference list:
+https://ece.iisc.ac.in/~spcom/2026/accepted_papers_complete.html
+
+Publication metadata verified against IEEE's Crossref deposit:
+https://api.crossref.org/works/10.1109/SPCOM71105.2026.11622932
+IEEE Xplore: https://ieeexplore.ieee.org/document/11622932/
