@@ -1,62 +1,57 @@
+<div align="center">
+
+<img src="images/logo.svg" width="96" alt="Research Publications logo">
+
 # Research Publications
 
-### Palak Deb Patra
+**Papers by Palak Deb Patra, with checked citations and links.**
 
-A growing collection of my research publications, citations, and related resources.
+<a href="#publications"><b>See The Papers</b></a>
 
-[GitHub](https://github.com/CaptainBlue793) · [Email](mailto:palakdevpatra@gmail.com)
+<sub><a href="https://github.com/CaptainBlue793">GitHub</a> · <a href="https://palakdebpatra.com/">Portfolio</a> · <a href="mailto:palakdevpatra@gmail.com">Email</a></sub>
 
-## Publication index
+</div>
 
-**1 paper currently catalogued** · Entries grouped by year, newest first.
+## Publications
 
-| Year | Publication | Venue | Resources |
-| --- | --- | --- | --- |
+| Year | Paper | Where | Links |
+|---|---|---|---|
 | 2026 | **Bidirectional Convolutional-GRU Integrated GAN for Unpaired Low-Light Image Enhancement** | IEEE SPCOM 2026, IISc Bengaluru | [Details](publications/2026/bidirectional-convgru-gan/README.md) · [DOI](https://doi.org/10.1109/SPCOM71105.2026.11622932) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11622932/) |
 
-## Featured publication
+## Brightening Dark Photos
 
-### Bidirectional Convolutional-GRU Integrated GAN for Unpaired Low-Light Image Enhancement
+**Palak Deb Patra**, Santosh Kumar Panda, Manoj Kumar Bishwal and Pankaj Kumar Sa. *2026 International
+Conference on Signal Processing and Communications (SPCOM)*, IEEE, pages 1–5.
 
-**Palak Deb Patra**, Santosh Kumar Panda, Manoj Kumar Bishwal, and Pankaj Kumar Sa.
+- **The problem.** Teaching a model to brighten dark photos usually takes pairs of the same scene, one
+  dark and one well lit. Those are hard to collect.
+- **The approach.** This paper learns from unpaired photos instead. It uses a generative adversarial
+  network (GAN) with bidirectional convolutional gated recurrent units.
+- **Topics.** Computer vision, image enhancement, deep learning, GANs and unpaired learning.
 
-2026 International Conference on Signal Processing and Communications (SPCOM), IEEE, pp. 1–5. Conference held July 16–18, 2026, Indian Institute of Science, Bengaluru, India.
+[Read more about the paper](publications/2026/bidirectional-convgru-gan/README.md).
 
-The work studies low-light image enhancement using a generative adversarial network with bidirectional convolutional gated recurrent units. It uses unpaired training images to learn enhancement without requiring aligned low-light and reference image pairs.
+## Cite A Paper
 
-**Topics:** Computer vision · Image enhancement · Deep learning · GANs · Unpaired learning
+Each paper's folder has a `citation.txt` to copy, such as
+[this one](publications/2026/bidirectional-convgru-gan/citation.txt). GitHub's **Cite this repository**
+button cites this collection, not a paper.
 
-[Read the publication entry →](publications/2026/bidirectional-convgru-gan/README.md)
+## What Is In Here
 
-## Repository layout
+| File | What It Is |
+|---|---|
+| `publications/<year>/<short-title>/` | One folder per paper, with its details and citation |
+| [`publications.json`](publications.json) | The same records, for programs to read |
+| [`templates/publication.md`](templates/publication.md) | A blank page for the next paper |
+| [`CITATION.cff`](CITATION.cff) | How to cite this collection |
 
-```text
-research-publications/
-├── README.md                      # Publication index
-├── CITATION.cff                    # Citation metadata for this collection
-├── publications.json              # Structured publication records
-├── CONTRIBUTING.md                # How to add or update a publication
-├── templates/
-│   └── publication.md             # Reusable publication page
-└── publications/
-    └── 2026/
-        └── bidirectional-convgru-gan/
-            ├── README.md          # Paper details and verification sources
-            └── citation.txt       # Citation for this paper
-```
+To add a paper, follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Adding future work
+## Good To Know
 
-Create a folder at `publications/<year>/<short-title>/`, copy the [publication template](templates/publication.md) into it as `README.md`, and add the paper to this index and [publications.json](publications.json). See [CONTRIBUTING.md](CONTRIBUTING.md) for the complete steps.
-
-The same structure supports conference papers, journal articles, and preprints. Each entry can link to its DOI, manuscript, code, datasets, slides, or poster as those resources become available.
-
-## Citations and source accuracy
-
-Use the citation in each publication folder when citing a paper. The GitHub **Cite this repository** action refers to this collection, not to an individual paper.
-
-The official SPCOM accepted-paper list verifies the current paper's title, author order, and conference acceptance. IEEE's metadata deposited with Crossref confirms its proceedings publication, author order, DOI, pages 1–5, and July 2026 publication month. The publication entry links the verification sources. Numerical research results have not been added without reviewing the manuscript.
-
-## Manuscripts and rights
-
-This repository currently contains publication records and links. Manuscripts, figures, datasets, and software retain their respective authors' and publishers' rights. Add files only when their distribution terms permit sharing, and record any applicable license alongside the resource.
+- The title, authors, acceptance and publication details were checked against the conference's
+  accepted-paper list and IEEE's records. Each paper's page links to the sources.
+- The paper's numerical results aren't listed here yet.
+- This collection holds records and links, not the papers themselves. Rights to the papers, figures and
+  data stay with their authors and publishers.
